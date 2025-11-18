@@ -1,0 +1,180 @@
+/* navbar styling */
+
+.main_div{
+    display: inline-flex;
+    border-color: blueviolet;
+    width:auto;
+    gap: 15px;
+    
+}
+
+nav ul li {
+    display: inline-flex;
+    text-decoration: none;
+   
+   
+}
+nav ul li a{
+    text-decoration: none;
+    margin-right: 40px;
+    font-weight: 600;
+    color: white;
+    font-family: sans-serif;
+    transition: 1s;
+
+}
+nav ul {
+    float: right;
+    background-color: black;
+}
+.logo a{
+    font-size: 30px;
+    margin-right: 440px;
+    font-weight: 600;
+    color: white;
+    font-family: sans-serif;
+}
+
+nav{
+    background-color: black;
+
+}
+
+.brand{
+    width: 700px;
+    height: 500px;
+    background-image: url(img2.jpg);
+    background-image: cover;
+    padding: 1px 0px 0px 0px;
+    box-shadow: 5px 10px 10px 10px;
+    border-style: ridge;
+    box-sizing: initial;
+
+}
+
+/* contact styling */
+
+.form_div{
+    width: 400px;
+    height: 400px;
+    background-color: rgb(6, 1, 12);
+    padding: 20px;
+    margin: 20px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    box-shadow: 30px 30px 30px 10px color #cfcaca;
+    color:aliceblue;
+   
+    
+}
+
+/* about us styling */
+.img {
+    background-image: url(img3.avif);
+    width: 600px;
+    height: 500px;
+    border-style: double;
+    border-width: 10px;
+    border-color: rgb(0, 0, 0);
+
+}
+
+.main-div {
+    display: inline-flex;
+    padding: 30px 30px 30px 30px;
+    background-color: rgb(24, 27, 29);
+    width: 1000px;
+
+}
+
+.text {
+    width: 600px;
+    height: 430px;
+    background-color: #424141;
+    color: rgb(7, 7, 7);
+    padding: 25px;
+    margin-left: 50px;
+    animation-name: animate;
+    animation-duration: 3s;
+    border-style: double;
+    border-width: 20px;
+    border-color: black;
+}
+
+@keyframes animate {
+    50% {
+        background-color: rgb(109, 98, 109)
+    }
+    70% {
+        background-color: #968585;
+    }
+}
+
+
+
+video {
+     box-shadow: 10px 5px 5px 5px; 
+     border-style: ridge;
+    border-width: 20px;
+    border-color: black;
+}
+
+.dropdown input{
+    display: none;
+}
+
+.menu{
+    display: none;
+}
+
+input:checked + label +.menu {
+    display: block;
+}
+
+/* position */
+
+.box{
+    width: 160px;
+    height: 100px;
+    background-color: rgb(8, 247, 247);
+    margin: 30px;
+}
+.static{
+    position: static;
+    left: 50px;
+}
+.relative{
+    position: relative;
+    left: 50px;
+}
+.absolute{
+    position: absolute;
+    left: 50px;
+    border: 8px solid black;
+    z-index: 1;
+}
+.sticky{
+    position: sticky;
+    top: 40px;
+}
+.fixed{
+    position: fixed;
+}
+
+@media (max-width:425px) {
+    .box {
+        background-color: blue;
+    }
+}
+
+@media (min-width:425px) {
+    .box {
+        background-color: rgb(143, 15, 182);
+    }
+}
+
+@media (min-width:768px) {
+    .box{
+        background-color: green;
+    }
+}
+
